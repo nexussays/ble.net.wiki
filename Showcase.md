@@ -1,4 +1,4 @@
-These apps have made use of the BLE.net library.
+These projects have made use of BLE.net
 
 ```
 Feel free to add your project to the list.
