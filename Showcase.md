@@ -1,8 +1,7 @@
-These projects have made use of BLE.net
-
+These projects have made use of BLE.net, add your project to the list!
 ```
-Feel free to add your project to the list.
-* [<Project_Name>](http://example.com) ([source](https://github.com/nexussays/ble.net))
+* [<Closed_Source_Project_Name>](http://example.com)
+* [<Open_Source_Project_Name>](http://example.com) ([source](https://github.com/username/repo))
 ```
 
 * [Example Project](http://example.com) ([source](https://github.com/nexussays/ble.net))
